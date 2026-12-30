@@ -1,0 +1,127 @@
+.ops {
+  width: min(1100px, 94%);
+  margin: 38px auto;
+  padding-bottom: 60px;
+  overflow-wrap: anywhere;
+}
+.ops a {
+  color: #aebdfa;
+}
+.ops h1 {
+  margin-bottom: 0;
+}
+.ops .ophead,
+.ops .buttons {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+.ops .ophead {
+  justify-content: space-between;
+}
+.ops .metrics,
+.ops .workspace,
+.ops .policies {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+.ops .metrics div,
+.ops section {
+  padding: 20px;
+  border-radius: 15px;
+  background: #15171d;
+  border: 1px solid #30333e;
+  min-width: 0;
+}
+.ops strong {
+  display: block;
+  font-size: 26px;
+  color: #afbee9;
+}
+.ops .workspace {
+  grid-template-columns: 30% minmax(0, 1fr);
+}
+.ops .policies {
+  grid-template-columns: 1fr 1fr;
+}
+.ops fieldset {
+  border: 0;
+  padding: 0;
+  min-width: 0;
+}
+.ops label {
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+.ops :is(button, input, select) {
+  max-width: 100%;
+  width: auto;
+  white-space: normal;
+}
+.ops button[aria-pressed="true"] {
+  background: #303d63;
+  border-color: #8ba6ed;
+}
+.ops .triprow {
+  width: 100%;
+  display: block;
+  text-align: left;
+  margin-bottom: 8px;
+  padding: 14px;
+}
+.ops small {
+  display: block;
+  margin-top: 5px;
+}
+.ops .stat,
+.ops pre {
+  border-top: 1px solid #373b45;
+  padding: 14px 0;
+  white-space: pre-wrap;
+}
+.ops summary {
+  cursor: pointer;
+}
+@media (max-width: 720px) {
+  .ops .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .ops .workspace,
+  .ops .policies {
+    grid-template-columns: 100%;
+  }
+  .ops .workspace > div {
+    max-height: 190px;
+    overflow: auto;
+  }
+}
+.ops .realrun .recoveryrow,
+.ops .realrun .placehead {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  border-bottom: 1px solid #373948;
+  padding: 14px 0;
+}
+.ops .realrun .recoveryrow > div {
+  flex: 1 1 250px;
+}
+.ops .realrun .recoveryrow select {
+  width: min(320px, 100%);
+}
+.ops .realrun .recoveryrow [role="status"] {
+  width: 100%;
+  color: #bdd4ff;
+}
+.ops .realrun label {
+  display: block;
+  min-width: 0;
+}
+.ops .realrun .machine {
+  margin-top: 22px;
+}

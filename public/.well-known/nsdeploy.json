@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "time_machine",
+      "front_man": "trip_guide",
+      "aliases": [
+        "time_machine",
+        "trip_guide"
+      ],
+      "url": "time_machine"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

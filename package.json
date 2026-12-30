@@ -1,0 +1,29 @@
+{
+  "name": "agent-time-machine",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname localhost --port 3010",
+    "build": "next build --webpack",
+    "start": "next start --hostname localhost --port 3010",
+    "test": "node --experimental-strip-types --test tests/*.mjs",
+    "partners": "node scripts/partners.mjs",
+    "test:browser": "node scripts/browser.mjs",
+    "walkthrough": "node scripts/walkthrough.mjs",
+    "test:travel": "node scripts/travel-browser.mjs"
+  },
+  "dependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3"
+  }
+}

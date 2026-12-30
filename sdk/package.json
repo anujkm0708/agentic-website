@@ -1,0 +1,7 @@
+{
+  "name": "agent-time-machine-sdk",
+  "version": "0.1.0",
+  "type":"module",
+  "exports":{".":"./index.js","./browser":"./browser.js"},
+  "files":["index.js","browser.js","README.md"]
+}
